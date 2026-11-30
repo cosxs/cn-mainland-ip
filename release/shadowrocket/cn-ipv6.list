@@ -1,5 +1,5 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-11-29T16:00:00Z from 13 collectors; NRO 2026-11-28; RPKI 2026-11-28
+# snapshot 2026-11-30T16:00:00Z from 13 collectors; NRO 2026-11-29; RPKI 2026-11-29
 # 0 IPv4 and 3532 IPv6 entries; license MIT
 IP-CIDR,2001:250::/30
 IP-CIDR,2001:255::/32
