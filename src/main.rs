@@ -1,8 +1,9 @@
 //! Runs the whole pipeline and writes `release/` (published) and `report/` (CI artifact).
 //!
-//! Optional environment variables for development:
-//! - `CN_IP_CACHE=.cache` keeps downloads on disk between runs;
-//! - `CN_IP_AT=2026-09-30T08:00Z` rebuilds a past snapshot.
+//! Optional environment variables:
+//! - `CN_IP_AT=2026-09-30T08:00Z` builds that snapshot instead of the latest one; the release
+//!   workflow sets it to the day's 08:00 UTC snapshot;
+//! - `CN_IP_CACHE=.cache` keeps downloads on disk between runs, for development.
 
 use std::path::{Path, PathBuf};
 use std::{env, fs};

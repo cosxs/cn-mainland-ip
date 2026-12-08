@@ -2,17 +2,51 @@ name: release
 
 on:
   schedule:
-    - cron: "0 10 * * *" # the 08:00 UTC RIS snapshot is published by then
+    # GitHub starts scheduled runs hours late and sometimes drops them, so try every 4 hours:
+    # a run whose snapshot is already released stops after the plan job.
+    - cron: "37 */4 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# A run plans only once the run before it has finished publishing.
 concurrency:
   group: release
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      snapshot: ${{ steps.plan.outputs.snapshot }}
+      build: ${{ steps.plan.outputs.build }}
+    steps:
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Each day's release is that day's 08:00 UTC snapshot, built from 12:00 UTC once every
+          # archive has had 4 hours to publish it. Any run in the 24 hours after that builds the
+          # same snapshot, so a late run still gives the day its release, with the same version.
+          snapshot=$(date -u -d '-12 hours' +%Y-%m-%dT08:00:00Z)
+          version=$(date -u -d "$snapshot" +%Y%m%d.%H%M)
+          # Empty when there is no release yet.
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name 2> "$RUNNER_TEMP/error") ||
+            grep -q "HTTP 404" "$RUNNER_TEMP/error" || { cat "$RUNNER_TEMP/error" >&2; exit 1; }
+          # Versions are fixed-width timestamps, so they compare as strings.
+          if [[ -n "$latest" && ! "$latest" < "$version" ]]; then
+            echo "::notice::nothing to do: $version is not newer than the latest release, $latest"
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::building $version"
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "snapshot=$snapshot" >> "$GITHUB_OUTPUT"
+
   release:
+    needs: plan
+    if: needs.plan.outputs.build == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -20,6 +54,8 @@ jobs:
 
       # Rewrites release/ only when every pre-publish check passes.
       - run: cargo run --release --locked
+        env:
+          CN_IP_AT: ${{ needs.plan.outputs.snapshot }}
 
       - uses: actions/upload-artifact@v7
         if: always()
@@ -33,18 +69,22 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add --all .
-          git diff --cached --quiet && exit 0
           manifest=../report/manifest.json
           version=$(jq -r '.snapshot | fromdateiso8601 | strftime("%Y%m%d.%H%M")' "$manifest")
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet -m "chore(release): $version"
-          # GitHub occasionally answers a push with a 500; main may also have moved during the build.
-          for attempt in 1 2 3 4; do
-            git pull --rebase --quiet origin main && git push --quiet origin HEAD:main && break
-            [ "$attempt" = 4 ] && exit 1
-            sleep $((attempt * 15))
-          done
+          if git diff --cached --quiet; then
+            # An earlier run pushed this snapshot but failed to create its release.
+            echo "release/ on main already holds $version"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --quiet -m "chore(release): $version"
+            # GitHub occasionally answers a push with a 500; main may also have moved during the build.
+            for attempt in 1 2 3 4; do
+              git pull --rebase --quiet origin main && git push --quiet origin HEAD:main && break
+              [ "$attempt" = 4 ] && exit 1
+              sleep $((attempt * 15))
+            done
+          fi
 
           # Release assets are flat: surge/cn.list is attached as surge.list,
           # surge/cn-ipv4.list as surge-ipv4.list.
