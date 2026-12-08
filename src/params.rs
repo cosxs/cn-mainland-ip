@@ -28,7 +28,9 @@ impl Collector {
 }
 
 /// Chosen by evaluating all 79 active collectors on 2026-09-30: together these 14 saw every
-/// domestic path that any collector saw. Every one must succeed, otherwise nothing is published.
+/// domestic path that any collector saw. One that published no RIB for the snapshot uses an older
+/// one (`MAX_RIB_AGE`), and up to `MAX_SKIPPED_COLLECTORS` with none at all are left out; any other
+/// failure means nothing is published.
 pub const COLLECTORS: [Collector; 14] = [
     Collector::ris("rrc25"),
     Collector::route_views("route-views.eqix"),
@@ -74,7 +76,7 @@ pub const MAX_RIB_AGE: SignedDuration = SignedDuration::from_hours(7 * 24);
 pub const MAX_SKIPPED_COLLECTORS: usize = 1;
 
 /// Downloads are tried this many times, waiting `RETRY_DELAY` times the attempt number in between:
-/// archives occasionally drop a connection, and one missing collector blocks the whole release.
+/// archives occasionally drop a connection, and a download that still fails blocks the whole release.
 pub const DOWNLOAD_ATTEMPTS: u32 = 3;
 pub const RETRY_DELAY: std::time::Duration = std::time::Duration::from_secs(30);
 
