@@ -1,6 +1,6 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-09T08:00:00Z from 14 collectors; NRO 2026-12-08; RPKI 2026-12-08
-# 6247 IPv4 and 0 IPv6 entries; license MIT
+# snapshot 2026-12-10T08:00:00Z from 14 collectors; NRO 2026-12-09; RPKI 2026-12-09
+# 6266 IPv4 and 0 IPv6 entries; license MIT
 ip-cidr, 1.0.1.0/24, direct
 ip-cidr, 1.0.2.0/23, direct
 ip-cidr, 1.0.8.0/21, direct
@@ -3056,7 +3056,26 @@ ip-cidr, 111.235.172.0/22, direct
 ip-cidr, 111.235.176.0/20, direct
 ip-cidr, 112.0.0.0/10, direct
 ip-cidr, 112.64.0.0/14, direct
-ip-cidr, 112.73.222.0/24, direct
+ip-cidr, 112.73.0.0/23, direct
+ip-cidr, 112.73.4.0/23, direct
+ip-cidr, 112.73.8.0/24, direct
+ip-cidr, 112.73.10.0/24, direct
+ip-cidr, 112.73.16.0/24, direct
+ip-cidr, 112.73.20.0/24, direct
+ip-cidr, 112.73.23.0/24, direct
+ip-cidr, 112.73.33.0/24, direct
+ip-cidr, 112.73.36.0/23, direct
+ip-cidr, 112.73.40.0/23, direct
+ip-cidr, 112.73.43.0/24, direct
+ip-cidr, 112.73.48.0/24, direct
+ip-cidr, 112.73.52.0/24, direct
+ip-cidr, 112.73.85.0/24, direct
+ip-cidr, 112.73.118.0/24, direct
+ip-cidr, 112.73.184.0/24, direct
+ip-cidr, 112.73.220.0/24, direct
+ip-cidr, 112.73.222.0/23, direct
+ip-cidr, 112.73.229.0/24, direct
+ip-cidr, 112.73.241.0/24, direct
 ip-cidr, 112.74.0.0/15, direct
 ip-cidr, 112.80.0.0/12, direct
 ip-cidr, 112.96.0.0/13, direct
@@ -4450,7 +4469,7 @@ ip-cidr, 183.255.224.0/21, direct
 ip-cidr, 183.255.232.0/23, direct
 ip-cidr, 183.255.238.0/23, direct
 ip-cidr, 183.255.240.0/20, direct
-ip-cidr, 185.2.48.0/24, direct
+ip-cidr, 185.2.48.0/23, direct
 ip-cidr, 185.192.56.0/22, direct
 ip-cidr, 188.131.128.0/17, direct
 ip-cidr, 192.51.172.0/23, direct
