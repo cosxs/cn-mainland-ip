@@ -1,6 +1,6 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-12T08:00:00Z from 14 collectors; NRO 2026-12-11; RPKI 2026-12-11
-# 0 IPv4 and 3507 IPv6 entries; license MIT
+# snapshot 2026-12-14T08:00:00Z from 14 collectors; NRO 2026-12-13; RPKI 2026-12-13
+# 0 IPv4 and 3518 IPv6 entries; license MIT
 ip6-cidr, 2001:250::/30, direct
 ip6-cidr, 2001:255::/32, direct
 ip6-cidr, 2001:7fa:5::/48, direct
@@ -2381,7 +2381,9 @@ ip6-cidr, 2406:840:e0ce::/48, direct
 ip6-cidr, 2406:840:e0d0::/44, direct
 ip6-cidr, 2406:840:e0e4::/48, direct
 ip6-cidr, 2406:840:e0e6::/47, direct
-ip6-cidr, 2406:840:e0e8::/45, direct
+ip6-cidr, 2406:840:e0e9::/48, direct
+ip6-cidr, 2406:840:e0ea::/47, direct
+ip6-cidr, 2406:840:e0ec::/46, direct
 ip6-cidr, 2406:840:e0f0::/44, direct
 ip6-cidr, 2406:840:e100::/45, direct
 ip6-cidr, 2406:840:e108::/46, direct
@@ -3209,7 +3211,16 @@ ip6-cidr, 240a:a040::/26, direct
 ip6-cidr, 240a:a080::/25, direct
 ip6-cidr, 240a:a100::/24, direct
 ip6-cidr, 240a:a200::/23, direct
-ip6-cidr, 240a:a400::/22, direct
+ip6-cidr, 240a:a400::/26, direct
+ip6-cidr, 240a:a440::/27, direct
+ip6-cidr, 240a:a460::/28, direct
+ip6-cidr, 240a:a470::/29, direct
+ip6-cidr, 240a:a479::/32, direct
+ip6-cidr, 240a:a47a::/31, direct
+ip6-cidr, 240a:a47c::/30, direct
+ip6-cidr, 240a:a480::/25, direct
+ip6-cidr, 240a:a500::/24, direct
+ip6-cidr, 240a:a600::/23, direct
 ip6-cidr, 240a:a800::/21, direct
 ip6-cidr, 240a:c000::/20, direct
 ip6-cidr, 240b:2000::/22, direct
