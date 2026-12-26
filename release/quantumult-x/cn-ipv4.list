@@ -1,6 +1,6 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-25T08:00:00Z from 14 collectors; NRO 2026-12-24; RPKI 2026-12-24
-# 6243 IPv4 and 0 IPv6 entries; license MIT
+# snapshot 2026-12-26T08:00:00Z from 14 collectors; NRO 2026-12-25; RPKI 2026-12-25
+# 6253 IPv4 and 0 IPv6 entries; license MIT
 ip-cidr, 1.0.1.0/24, direct
 ip-cidr, 1.0.2.0/23, direct
 ip-cidr, 1.0.8.0/21, direct
@@ -1063,12 +1063,15 @@ ip-cidr, 101.144.0.0/12, direct
 ip-cidr, 101.192.0.0/18, direct
 ip-cidr, 101.192.68.0/22, direct
 ip-cidr, 101.192.84.0/22, direct
+ip-cidr, 101.192.112.0/20, direct
 ip-cidr, 101.192.132.0/22, direct
 ip-cidr, 101.192.164.0/22, direct
 ip-cidr, 101.192.168.0/21, direct
 ip-cidr, 101.192.176.0/20, direct
 ip-cidr, 101.192.192.0/19, direct
 ip-cidr, 101.193.0.0/18, direct
+ip-cidr, 101.193.72.0/21, direct
+ip-cidr, 101.193.80.0/22, direct
 ip-cidr, 101.193.100.0/22, direct
 ip-cidr, 101.193.108.0/22, direct
 ip-cidr, 101.193.112.0/22, direct
@@ -1439,7 +1442,12 @@ ip-cidr, 103.45.0.0/18, direct
 ip-cidr, 103.45.72.0/21, direct
 ip-cidr, 103.45.80.0/20, direct
 ip-cidr, 103.45.96.0/19, direct
-ip-cidr, 103.45.128.0/18, direct
+ip-cidr, 103.45.128.0/20, direct
+ip-cidr, 103.45.145.0/24, direct
+ip-cidr, 103.45.146.0/23, direct
+ip-cidr, 103.45.148.0/22, direct
+ip-cidr, 103.45.152.0/21, direct
+ip-cidr, 103.45.160.0/19, direct
 ip-cidr, 103.45.192.0/19, direct
 ip-cidr, 103.45.224.0/22, direct
 ip-cidr, 103.45.248.0/22, direct
@@ -1633,7 +1641,6 @@ ip-cidr, 103.67.144.0/21, direct
 ip-cidr, 103.67.172.0/22, direct
 ip-cidr, 103.67.192.0/22, direct
 ip-cidr, 103.67.212.0/22, direct
-ip-cidr, 103.67.252.0/22, direct
 ip-cidr, 103.68.64.0/22, direct
 ip-cidr, 103.68.88.0/22, direct
 ip-cidr, 103.68.100.0/22, direct
@@ -3322,7 +3329,9 @@ ip-cidr, 117.120.128.0/20, direct
 ip-cidr, 117.120.144.0/21, direct
 ip-cidr, 117.120.152.0/22, direct
 ip-cidr, 117.120.160.0/19, direct
+ip-cidr, 117.120.192.0/21, direct
 ip-cidr, 117.120.216.0/22, direct
+ip-cidr, 117.120.232.0/21, direct
 ip-cidr, 117.120.248.0/21, direct
 ip-cidr, 117.121.0.0/17, direct
 ip-cidr, 117.121.128.0/18, direct
@@ -5994,6 +6003,7 @@ ip-cidr, 211.102.0.0/17, direct
 ip-cidr, 211.102.128.0/21, direct
 ip-cidr, 211.102.144.0/21, direct
 ip-cidr, 211.102.160.0/20, direct
+ip-cidr, 211.102.188.0/22, direct
 ip-cidr, 211.102.192.0/18, direct
 ip-cidr, 211.103.0.0/16, direct
 ip-cidr, 211.136.0.0/13, direct
