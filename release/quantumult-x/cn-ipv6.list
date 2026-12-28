@@ -1,6 +1,6 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-27T08:00:00Z from 14 collectors; NRO 2026-12-26; RPKI 2026-12-26
-# 0 IPv4 and 3534 IPv6 entries; license MIT
+# snapshot 2026-12-28T08:00:00Z from 14 collectors; NRO 2026-12-27; RPKI 2026-12-27
+# 0 IPv4 and 3505 IPv6 entries; license MIT
 ip6-cidr, 2001:250::/30, direct
 ip6-cidr, 2001:255::/32, direct
 ip6-cidr, 2001:7fa:5::/48, direct
@@ -2558,8 +2558,7 @@ ip6-cidr, 2406:840:f6c0::/42, direct
 ip6-cidr, 2406:840:f700::/40, direct
 ip6-cidr, 2406:840:f800::/42, direct
 ip6-cidr, 2406:840:f840::/43, direct
-ip6-cidr, 2406:840:f865::/48, direct
-ip6-cidr, 2406:840:f866::/47, direct
+ip6-cidr, 2406:840:f864::/46, direct
 ip6-cidr, 2406:840:f86a::/47, direct
 ip6-cidr, 2406:840:f86d::/48, direct
 ip6-cidr, 2406:840:f86e::/47, direct
@@ -3160,7 +3159,6 @@ ip6-cidr, 2408:4004::/30, direct
 ip6-cidr, 2408:4008::/29, direct
 ip6-cidr, 2408:4010::/30, direct
 ip6-cidr, 2408:4014::/31, direct
-ip6-cidr, 2408:4016:1::/48, direct
 ip6-cidr, 2408:4016:2::/47, direct
 ip6-cidr, 2408:4016:4::/46, direct
 ip6-cidr, 2408:4016:8::/45, direct
@@ -3193,45 +3191,18 @@ ip6-cidr, 240a:2000::/24, direct
 ip6-cidr, 240a:4000::/21, direct
 ip6-cidr, 240a:6000::/24, direct
 ip6-cidr, 240a:8000::/21, direct
-ip6-cidr, 240a:a000::/24, direct
-ip6-cidr, 240a:a100::/25, direct
-ip6-cidr, 240a:a180::/26, direct
-ip6-cidr, 240a:a1c0::/28, direct
-ip6-cidr, 240a:a1d0::/29, direct
-ip6-cidr, 240a:a1d8::/31, direct
-ip6-cidr, 240a:a1db::/32, direct
-ip6-cidr, 240a:a1dc::/30, direct
-ip6-cidr, 240a:a1e0::/27, direct
-ip6-cidr, 240a:a200::/25, direct
-ip6-cidr, 240a:a280::/26, direct
-ip6-cidr, 240a:a2c0::/28, direct
-ip6-cidr, 240a:a2d0::/29, direct
-ip6-cidr, 240a:a2d8::/31, direct
-ip6-cidr, 240a:a2db::/32, direct
-ip6-cidr, 240a:a2dc::/30, direct
-ip6-cidr, 240a:a2e0::/27, direct
-ip6-cidr, 240a:a300::/24, direct
-ip6-cidr, 240a:a400::/24, direct
-ip6-cidr, 240a:a500::/25, direct
-ip6-cidr, 240a:a580::/26, direct
-ip6-cidr, 240a:a5c0::/27, direct
-ip6-cidr, 240a:a5e0::/28, direct
-ip6-cidr, 240a:a5f0::/29, direct
-ip6-cidr, 240a:a5f8::/31, direct
-ip6-cidr, 240a:a5fb::/32, direct
-ip6-cidr, 240a:a5fc::/30, direct
-ip6-cidr, 240a:a600::/23, direct
-ip6-cidr, 240a:a800::/23, direct
-ip6-cidr, 240a:aa00::/26, direct
-ip6-cidr, 240a:aa40::/27, direct
-ip6-cidr, 240a:aa60::/30, direct
-ip6-cidr, 240a:aa64::/32, direct
-ip6-cidr, 240a:aa66::/31, direct
-ip6-cidr, 240a:aa68::/29, direct
-ip6-cidr, 240a:aa70::/28, direct
-ip6-cidr, 240a:aa80::/25, direct
-ip6-cidr, 240a:ab00::/24, direct
-ip6-cidr, 240a:ac00::/22, direct
+ip6-cidr, 240a:a000::/26, direct
+ip6-cidr, 240a:a040::/27, direct
+ip6-cidr, 240a:a060::/29, direct
+ip6-cidr, 240a:a068::/30, direct
+ip6-cidr, 240a:a06d::/32, direct
+ip6-cidr, 240a:a06e::/31, direct
+ip6-cidr, 240a:a070::/28, direct
+ip6-cidr, 240a:a080::/25, direct
+ip6-cidr, 240a:a100::/24, direct
+ip6-cidr, 240a:a200::/23, direct
+ip6-cidr, 240a:a400::/22, direct
+ip6-cidr, 240a:a800::/21, direct
 ip6-cidr, 240a:c000::/20, direct
 ip6-cidr, 240b:2000::/22, direct
 ip6-cidr, 240b:6000::/20, direct
