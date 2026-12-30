@@ -1,5 +1,5 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-29T08:00:00Z from 14 collectors; NRO 2026-12-28; RPKI 2026-12-28
+# snapshot 2026-12-30T08:00:00Z from 14 collectors; NRO 2026-12-29; RPKI 2026-12-29
 # 6253 IPv4 and 0 IPv6 entries; license MIT
 payload:
   - '1.0.1.0/24'
@@ -2175,7 +2175,7 @@ payload:
   - '103.139.22.0/23'
   - '103.139.92.0/23'
   - '103.139.134.0/23'
-  - '103.139.137.0/24'
+  - '103.139.136.0/23'
   - '103.139.172.0/23'
   - '103.139.204.0/23'
   - '103.139.212.0/23'
