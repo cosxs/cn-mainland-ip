@@ -1,6 +1,6 @@
 # cn-mainland-ip: mainland China IP ranges derived from BGP routing data
-# snapshot 2026-12-30T08:00:00Z from 14 collectors; NRO 2026-12-29; RPKI 2026-12-29
-# 0 IPv4 and 3496 IPv6 entries; license MIT
+# snapshot 2026-12-31T08:00:00Z from 14 collectors; NRO 2026-12-30; RPKI 2026-12-30
+# 0 IPv4 and 3504 IPv6 entries; license MIT
 ip6-cidr, 2001:250::/30, direct
 ip6-cidr, 2001:255::/32, direct
 ip6-cidr, 2001:7fa:5::/48, direct
@@ -1291,7 +1291,6 @@ ip6-cidr, 2403:6380:33::/48, direct
 ip6-cidr, 2403:6380:37::/48, direct
 ip6-cidr, 2403:6380:38::/45, direct
 ip6-cidr, 2403:6380:41::/48, direct
-ip6-cidr, 2403:6380:43::/48, direct
 ip6-cidr, 2403:6380:44::/46, direct
 ip6-cidr, 2403:6380:48::/45, direct
 ip6-cidr, 2403:6380:50::/44, direct
@@ -2166,7 +2165,6 @@ ip6-cidr, 2406:840:cd0::/44, direct
 ip6-cidr, 2406:840:ce0::/43, direct
 ip6-cidr, 2406:840:d00::/40, direct
 ip6-cidr, 2406:840:e00::/39, direct
-ip6-cidr, 2406:840:1000::/48, direct
 ip6-cidr, 2406:840:1002::/47, direct
 ip6-cidr, 2406:840:1004::/46, direct
 ip6-cidr, 2406:840:1008::/45, direct
@@ -2206,7 +2204,6 @@ ip6-cidr, 2406:840:2808::/45, direct
 ip6-cidr, 2406:840:2810::/44, direct
 ip6-cidr, 2406:840:2820::/43, direct
 ip6-cidr, 2406:840:2840::/42, direct
-ip6-cidr, 2406:840:2880::/48, direct
 ip6-cidr, 2406:840:2882::/47, direct
 ip6-cidr, 2406:840:2884::/46, direct
 ip6-cidr, 2406:840:2888::/45, direct
@@ -3193,7 +3190,18 @@ ip6-cidr, 240a:2000::/24, direct
 ip6-cidr, 240a:4000::/21, direct
 ip6-cidr, 240a:6000::/24, direct
 ip6-cidr, 240a:8000::/21, direct
-ip6-cidr, 240a:a000::/20, direct
+ip6-cidr, 240a:a000::/23, direct
+ip6-cidr, 240a:a200::/24, direct
+ip6-cidr, 240a:a300::/26, direct
+ip6-cidr, 240a:a340::/31, direct
+ip6-cidr, 240a:a342::/32, direct
+ip6-cidr, 240a:a344::/30, direct
+ip6-cidr, 240a:a348::/29, direct
+ip6-cidr, 240a:a350::/28, direct
+ip6-cidr, 240a:a360::/27, direct
+ip6-cidr, 240a:a380::/25, direct
+ip6-cidr, 240a:a400::/22, direct
+ip6-cidr, 240a:a800::/21, direct
 ip6-cidr, 240a:c000::/20, direct
 ip6-cidr, 240b:2000::/22, direct
 ip6-cidr, 240b:6000::/20, direct
